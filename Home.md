@@ -1,1 +1,1 @@
-Welcome to the cryptojs wiki!
+Please read the FAQ wiki.
